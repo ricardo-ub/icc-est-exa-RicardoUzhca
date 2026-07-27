@@ -1,18 +1,12 @@
-## Getting Started
+## Examen final
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Nombre: Ricardo Uzhca
+## Fecha: 27/07/2026 
 
-## Folder Structure
+## MetodoA
+Se implementa un TreeSet para evitar los duplicados porque solo debe conservarse una aparacion al tener la misma carga de trabajo y mismo codigo, se garantiza el orden de forma descendente al comparar el double y se encuentran en empate este compara sin importar minusculas o mayusculas del codigo del proyecto y para devolver la lista ordenada se compara si es mayor o igual a la carga minima y se retorna el resultado final.
 
-The workspace contains two folders by default, where:
+la complejidad temporal que se usa en O(n)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## MetodoB
+Se implementa un Map String y un Set de los proyectos para poder devolver clasificar los proyectos mediante clave-valor y poder retornar lo elementos de la categoria que se pide evitando duplicados asimismo con el TreeSet solo debe conservarse una aparacion al tener la misma prioridad se garantiza el orden de forma descendente, se encuentran en empate este compara sin importar minusculas o mayusculas del codigo del proyecto.
